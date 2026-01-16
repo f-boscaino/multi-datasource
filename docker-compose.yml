@@ -1,0 +1,16 @@
+services:
+  multi-datasource:
+    build:
+      context: .
+    ports:
+      - "8080:8080"
+    environment:
+      - JDBC_CONNECTION_STRING=jdbc:h2:mem
+      - USER_DATABASE_NAME=userdb
+      - USER_DATABASE_USERNAME=sa
+      - USER_DATABASE_PASSWORD=password
+      - USER_DATABASE_DRIVER=org.h2.Driver
+      - ACTIVITY_DATABASE_NAME=activitydb
+      - ACTIVITY_DATABASE_USERNAME=sa
+      - ACTIVITY_DATABASE_PASSWORD=password
+      - ACTIVITY_DATABASE_DRIVER=org.h2.Driver
